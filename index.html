@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Prediction</title>
+    <style>
+        body { font-family: Arial; text-align: center; background: linear-gradient(to right, #7b2ff7, #ff5e8a); margin: 0; padding: 20px; }
+        .box { background: white; width: 420px; margin: 40px auto; padding: 30px; border-radius: 20px; box-shadow: 0 0 20px rgba(0,0,0,0.3); }
+        h2 { color: #7b2ff7; }
+        input { width: 90%; padding: 12px; margin: 8px; border-radius: 10px; border: 2px solid #ddd; }
+        button { padding: 13px 30px; background: linear-gradient(to right, #00aaff, #7b2ff7); color: white; border: none; border-radius: 20px; font-size: 16px; cursor: pointer; }
+        .footer { margin-top: 20px; font-size: 13px; color: #555; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2>🏠 House Price Prediction</h2>
+        <p>Using Multiple Linear Regression</p>
+
+        <form action="/predict" method="post">
+            <input type="number" name="bedrooms" placeholder="🛏️ Bedrooms" required><br>
+            <input type="number" name="bathrooms" placeholder="🛁 Bathrooms" required><br>
+            <input type="number" name="sqft_living" placeholder="🏡 Sqft Living" required><br>
+            <input type="number" name="floors" placeholder="🏢 Floors" required><br>
+            <input type="number" name="yr_built" placeholder="📅 Year Built" required><br>
+            <button type="submit">✨ Predict Price</button>
+        </form>
+
+        <h3 style="color:green;">{{ prediction_text }}</h3>
+
+        <div class="footer">
+            Project Done By: Aishwarya
+        </div>
+    </div>
+</body>
+</html>
